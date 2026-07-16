@@ -1,0 +1,47 @@
+                                          South African children with BMI data
+
+  Obs  id    ht5   wt5            BMI
+    1   1  1.025  13.5  12.8494943486
+    2   2  1.123  18.5  14.6693954385
+    3   3   1.09  19.8  16.6652638667
+    4   4  1.113  20.4   16.467961339
+    5   5  1.065  18.3  16.1343648747
+    6   6  1.063  17.3  15.3101545264
+    7   7  1.112  19.2   15.527146628
+    8   8  1.134  19.5  15.1638158693
+    9   9  1.039  16.6  15.3771904391
+   10  10  1.118  17.9  14.3208707089
+
+                                         child id, sbp, dbp and classification
+
+  Obs  id  msbp  mdbp                              htn
+    1   1   110    70                     Normotensive
+    2   2   110    80                     Normotensive
+    3   3    90    50                     Normotensive
+    4   4   110    60                     Normotensive
+    5   5   120    80                     Normotensive
+    6   6   100    60                     Normotensive
+    7   7   100    70                     Normotensive
+    8   8   110    80                     Normotensive
+    9   9    90    60                     Normotensive
+   10  10   120    80                     Normotensive
+   11  11   100    50                     Normotensive
+   12  12   120    80                     Normotensive
+   13  13   110    60                     Normotensive
+   14  14   120    80                     Normotensive
+   15  15   110    70                     Normotensive
+   16  16   120    80                     Normotensive
+   17  17   110    70                     Normotensive
+   18  18    90    60                     Normotensive
+   19  19   120    70                     Normotensive
+   20  20   100    70                     Normotensive
+   21  21   100    70                     Normotensive
+   22  22   100    70                     Normotensive
+   23  23   130    90  Isolated diastolic hypertension
+   24  24    80    60                     Normotensive
+   25  25   110    80                     Normotensive
+   26  26   120    80                     Normotensive
+   27  27   110    80                     Normotensive
+   28  28   120    70                     Normotensive
+   29  29   110    70                     Normotensive
+   30  30   100    60                     Normotensive

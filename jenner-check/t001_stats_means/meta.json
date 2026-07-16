@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_stats_means",
+  "source_file": "ChildHealthAnalysis.sas",
+  "source_blob_sha": "e51211a1e07dcfc12adf7c385097dbf672c6e628",
+  "source_commit": "d3f665a7f1f546c2150afbc3f091f8bef94ace5c",
+  "notes": "Q1: inline (x,y) datalines -> PROC PRINT + PROC MEANS (N mean std). Self-contained; unchanged from source except the options obs cap moved to autoexec."
+}

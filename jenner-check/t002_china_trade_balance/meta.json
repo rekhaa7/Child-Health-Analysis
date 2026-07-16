@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_china_trade_balance",
+  "source_file": "ChildHealthAnalysis.sas",
+  "source_blob_sha": "e51211a1e07dcfc12adf7c385097dbf672c6e628",
+  "source_commit": "d3f665a7f1f546c2150afbc3f091f8bef94ace5c",
+  "notes": "Q2: China#1.dat inlined as datalines (35 rows, real repo data); balance=exports-imports, decade if/then/else, WHERE year>=1980. infile path replaced by inline data; trailing \"title ... run;\" split into \"title ...; run;\"."
+}
