@@ -1,0 +1,51 @@
+                                                       Table One
+
+  Obs  ID   Name  Prescore
+    1  11  Joe          19
+    2  13  Darcy        22
+    3  12  Ted          21
+    4  14  Jenny        23
+    5  16  Chris        17
+    6  18  Jane         21
+    7  19  Jeff         24
+    8  15  Bill         18
+    9  17  Bill         22
+
+                                                       Table Two
+
+  Obs  ID  Postscore
+    1  12         22
+    2  11         39
+    3  13         42
+    4  17         42
+    5  14         21
+    6  19         18
+    7  15         11
+    8  16         37
+    9  20         21
+
+                                              Merged-Sorted One Two tables
+
+  Obs  ID   Name  Prescore  Postscore
+    1  11  Joe          19         39
+    2  12  Ted          21         22
+    3  13  Darcy        22         42
+    4  14  Jenny        23         21
+    5  15  Bill         18         11
+    6  16  Chris        17         37
+    7  17  Bill         22         42
+    8  18  Jane         21          .
+    9  19  Jeff         24         18
+   10  20                .         21
+
+                                             OneTwo with No Missing Values
+
+  Obs  ID   Name  Prescore  Postscore
+    1  11  Joe          19         39
+    2  12  Ted          21         22
+    3  13  Darcy        22         42
+    4  14  Jenny        23         21
+    5  15  Bill         18         11
+    6  16  Chris        17         37
+    7  17  Bill         22         42
+    8  19  Jeff         24         18
